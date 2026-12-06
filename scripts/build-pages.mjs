@@ -181,7 +181,7 @@ function homePage(t) {
   const c = t.contact;
   const links = [`<a href="${site.play_developer}" target="_blank" rel="noopener">${c.play}</a>`]
     .concat(site.socials.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${s.label}</a>`)).join("\n      ");
-  const legal = [`<a href="/privacy/">${t.legal.privacy}</a>`].concat(site.apps.map((a) => `<a href="${a.policy}">${t.legal[a.id]}</a>`)).join("\n      ");
+  const legal = [`<a href="/privacy/">${t.legal.privacy}</a>`].concat(site.apps.map((a) => `<a href="${a.policy}">${t.legal[a.id]}</a>`), [`<a href="/terms/">${t.legal.terms}</a>`]).join("\n      ");
 
   return `${head(t, { title: t.title, description: t.description, path: t.path })}
 <body>
@@ -268,7 +268,7 @@ function policyPage(name) {
   const body = src.slice(m[0].length).trim();
   const t = LANGS[0]; /* politika sayfalari TR+EN tek sayfa; kabuk TR */
   const path = `/${name}/`;
-  const legal = [`<a href="/privacy/">${t.legal.privacy}</a>`].concat(site.apps.map((a) => `<a href="${a.policy}">${t.legal[a.id]}</a>`)).join("\n  ");
+  const legal = [`<a href="/privacy/">${t.legal.privacy}</a>`].concat(site.apps.map((a) => `<a href="${a.policy}">${t.legal[a.id]}</a>`), [`<a href="/terms/">${t.legal.terms}</a>`]).join("\n  ");
   return `${head(t, { title, description, path })}
 <body>
 <a class="skip" href="#icerik">${t.skip}</a>
@@ -331,7 +331,7 @@ function redirectPage(to) {
 
 function sitemap() {
   const today = new Date().toISOString().slice(0, 10);
-  const urls = LANGS.map((l) => l.path).concat(["/privacy/"], site.apps.map((a) => a.policy));
+  const urls = LANGS.map((l) => l.path).concat(["/privacy/"], site.apps.map((a) => a.policy), ["/terms/"]);
   const items = urls.map((u) => {
     const alts = (u === "/" || u === "/en/")
       ? LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l.lang}" href="${site.domain}${l.path}"/>`).join("\n") + "\n"
