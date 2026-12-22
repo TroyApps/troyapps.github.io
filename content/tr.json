@@ -67,6 +67,14 @@
         "Yüz kontrolü",
         "Ağızla komut"
       ],
+      "about": {
+        "q": "TikTok ekrana dokunmadan nasıl kaydırılır?",
+        "p": [
+          "Android telefonuna AirMouseHand'i kur, kamera ve erişilebilirlik izinlerini ver, Başlat'a bas. Kameranın önünde başparmağınla işaret parmağını birleştirince uygulama sonraki videoya geçer. Ellerin doluysa yüz kontrolünü aç, ağzını açman yeter.",
+          "TikTok, Instagram Reels, YouTube Shorts ve kaydırarak gezdiğin diğer uygulamalarda çalışır. Yemek yaparken, yerken, spor yaparken ya da eldivenliyken kullan. Kamera görüntüsü telefonunda işlenir, telefondan çıkmaz.",
+          "Google Play'de ücretsiz, Android 8.0 ve üstünde çalışır. Tek seferlik Premium, reklamları ve 15 dakikalık oturum sınırını kaldırır."
+        ]
+      },
       "caps": [
         "Ellerin unlu mu? Dert değil",
         "Ekrana dokunmadan kaydır",

@@ -156,12 +156,18 @@ function appPanel(t, app, figFrom, figTo, idx) {
     thumbs.push(`        <figure class="thumb" style="--r:${ROTS[i % ROTS.length]}deg" data-cap="${esc(`${t.fig} ${n} · ${cap}`)}"><img src="${shotPath(app, t.lang, i + 1)}" alt="${esc(cap)}" loading="lazy" width="${(app.shot_size || [720, 1562])[0]}" height="${(app.shot_size || [720, 1562])[1]}"><figcaption>${t.fig} ${n}</figcaption></figure>`);
   }
   const feats = ta.feats.map((f) => `        <li>${esc(f)}</li>`).join("\n");
+  /* Istege bagli soru-cevap metni (arama ve yapay zeka aramalari da bunu okur) */
+  const about = ta.about ? `
+      <div class="about">
+        <h3>${esc(ta.about.q)}</h3>
+${ta.about.p.map((p) => `        <p>${esc(p)}</p>`).join("\n")}
+      </div>` : "";
   return `  <div class="panel" id="p-${app.id}" role="tabpanel" data-panel="${app.id}">
     <div><div class="panel-in">
       <p class="lead${idx % 2 ? " w" : ""}">${esc(ta.lead)}</p>
       <ul class="feats">
 ${feats}
-      </ul>
+      </ul>${about}
       <div class="meta">
         <span class="figrange">${t.fig} ${figFrom}–${figTo} · ${t.live}</span>
         <a class="play" href="${app.play}" target="_blank" rel="noopener">${PLAY_SVG}<span>${esc(ta.get)}</span></a>

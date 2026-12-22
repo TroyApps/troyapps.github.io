@@ -100,6 +100,9 @@ body.scrolled .brand-mini{opacity:1;transform:none}
 .feats li{font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:#cfcdc7;padding:6px 10px;border:1px dashed rgba(255,255,255,.28);border-radius:999px;background:rgba(15,15,17,.7);transform:rotate(var(--fr,0deg))}
 .feats li:nth-child(odd){--fr:-.8deg}
 .feats li:nth-child(even){--fr:.7deg}
+.about{max-width:62ch;margin:18px 0 10px;padding:0 12px;text-align:left}
+.about h3{margin:0 0 8px;font-family:var(--display);font-weight:400;font-size:1.15rem;line-height:1.2;letter-spacing:-.01em;color:#fff;text-wrap:balance}
+.about p{margin:0 0 10px;font-size:.86rem;line-height:1.65;color:#cfcdc7;text-wrap:pretty}
 .panel .meta{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:center;margin-top:6px}
 .figrange{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:#a3a19b}
 .play{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:rgba(20,20,22,.8);color:#fff;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;transition:background .2s}
