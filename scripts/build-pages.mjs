@@ -159,8 +159,7 @@ function appPanel(t, app, figFrom, figTo, idx) {
   /* Istege bagli soru-cevap metni (arama ve yapay zeka aramalari da bunu okur) */
   const about = ta.about ? `
       <div class="about">
-        <h3>${esc(ta.about.q)}</h3>
-${ta.about.p.map((p) => `        <p>${esc(p)}</p>`).join("\n")}
+${ta.about.map((s) => `        <h3>${esc(s.q)}</h3>\n${s.p.map((p) => `        <p>${esc(p)}</p>`).join("\n")}`).join("\n")}
       </div>` : "";
   return `  <div class="panel" id="p-${app.id}" role="tabpanel" data-panel="${app.id}">
     <div><div class="panel-in">

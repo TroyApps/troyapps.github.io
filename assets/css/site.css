@@ -102,6 +102,7 @@ body.scrolled .brand-mini{opacity:1;transform:none}
 .feats li:nth-child(even){--fr:.7deg}
 .about{max-width:62ch;margin:18px 0 10px;padding:0 12px;text-align:left}
 .about h3{margin:0 0 8px;font-family:var(--display);font-weight:400;font-size:1.15rem;line-height:1.2;letter-spacing:-.01em;color:#fff;text-wrap:balance}
+.about p+h3{margin-top:22px}
 .about p{margin:0 0 10px;font-size:.86rem;line-height:1.65;color:#cfcdc7;text-wrap:pretty}
 .panel .meta{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:center;margin-top:6px}
 .figrange{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:#a3a19b}
@@ -166,6 +167,7 @@ body.scrolled .brand-mini{opacity:1;transform:none}
 @media (max-width:820px){
   .top{padding:12px 14px 22px;background:linear-gradient(180deg,rgba(5,5,6,.96) 55%,rgba(5,5,6,0))}
   .panel .lead{max-width:calc(100vw - 40px)}
+  .about{justify-self:start;max-width:calc(100vw - 36px)}
   .socials{display:none}
   .brand-mini{width:110px}
   .index{display:none}
